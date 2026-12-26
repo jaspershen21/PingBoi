@@ -1,25 +1,26 @@
-// Require necessary command handling modules
-const fs = require("fs");
-const path = require("path");
-
-// Require necessary discord.js classes
+const fs = require("node:fs");
+const path = require("node:path");
 const { Client, Collection, GatewayIntentBits } = require("discord.js");
+const { stopSpam } = require("./helpers.js");
 
-// Require token
 require("dotenv").config();
-const { TOKEN } = process.env;
 
-// Create a new client instance
+const { TOKEN } = process.env;
+if (!TOKEN) {
+	console.error("Missing TOKEN environment variable.");
+	process.exit(1);
+}
+
 const client = new Client({ intents: [GatewayIntentBits.Guilds] });
 
-// let isDisabled = false;
-// let isPinging = false;
-
-// Enable cooldowns
+client.commands = new Collection();
 client.cooldowns = new Collection();
+client.state = {
+	isDisabled: false,
+	spam: null,
+};
 
 // Load commands
-client.commands = new Collection();
 const commandsPath = path.join(__dirname, "commands");
 const commandFiles = fs
 	.readdirSync(commandsPath)
@@ -32,13 +33,13 @@ for (const file of commandFiles) {
 	if ("data" in command && "execute" in command) {
 		client.commands.set(command.data.name, command);
 	} else {
-		console.log(
+		console.warn(
 			`[WARNING] The command at ${filePath} is missing a required "data" or "execute" property.`
 		);
 	}
 }
 
-// Read event files
+// Load events
 const eventsPath = path.join(__dirname, "events");
 const eventFiles = fs
 	.readdirSync(eventsPath)
@@ -55,14 +56,13 @@ for (const file of eventFiles) {
 	}
 }
 
-module.exports = {
-	// // Constants
-	// ownerID,
-	// client,
-	// defaultStatus,
-	// // Variables
-	// isPinging,
-	// isDisabled
-};
+function shutdown() {
+	stopSpam(client);
+	client.destroy();
+	process.exit(0);
+}
+
+process.on("SIGINT", shutdown);
+process.on("SIGTERM", shutdown);
 
 client.login(TOKEN);

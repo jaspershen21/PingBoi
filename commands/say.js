@@ -1,4 +1,4 @@
-const { SlashCommandBuilder } = require("discord.js");
+const { MessageFlags, SlashCommandBuilder } = require("discord.js");
 
 const data = new SlashCommandBuilder()
 	.setName("say")
@@ -11,12 +11,16 @@ const data = new SlashCommandBuilder()
 	);
 
 async function execute(interaction) {
-	const channel = interaction.client.channels.cache.get(
-		interaction.channelId
-	);
-	const repeatMessage = interaction.options.getString("input");
+	const channel =
+		interaction.channel ??
+		(await interaction.client.channels.fetch(interaction.channelId));
+	const repeatMessage = interaction.options.getString("input", true);
 
-	channel.send(repeatMessage);
+	await channel.send(repeatMessage);
+	await interaction.reply({
+		content: "Sent!",
+		flags: MessageFlags.Ephemeral,
+	});
 }
 
 module.exports = {

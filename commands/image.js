@@ -1,4 +1,6 @@
-const { SlashCommandBuilder } = require("discord.js");
+const { MessageFlags, SlashCommandBuilder } = require("discord.js");
+const { getJson } = require("serpapi");
+const { getRandomInt } = require("../helpers.js");
 
 const data = new SlashCommandBuilder()
 	.setName("image")
@@ -11,37 +13,40 @@ const data = new SlashCommandBuilder()
 	);
 
 async function execute(interaction) {
-	const bot = require("./../bot.js");
-	const SerpApi = require("google-search-results-nodejs");
-	const search = new SerpApi.GoogleSearch(
-		"44a20c71539654ff8e754c35d6326bf23fe34652c5f9468d9a8d752ec7609112"
-	);
+	const apiKey = process.env.SERPAPI_KEY;
+	if (!apiKey) {
+		await interaction.reply({
+			content: "Image search is not configured (missing SERPAPI_KEY).",
+			flags: MessageFlags.Ephemeral,
+		});
+		return;
+	}
 
 	const params = {
 		engine: "google",
-		q: interaction.options.getString("query").split(" ").join("+"),
+		q: interaction.options.getString("query"),
 		google_domain: "google.com",
 		gl: "us",
 		hl: "en",
 		tbm: "isch",
+		api_key: apiKey,
 	};
 
 	await interaction.deferReply();
-	await search.json(params, (resultsData) =>
-		interaction
-			.editReply(
-				resultsData["images_results"][
-					bot.getRandomInt(data["images_results"].length)
-				]["original"]
-			)
-			.catch((err) => {
-				console.error(err);
-				interaction.reply({
-					content: "Uh oh something broke",
-					ephemeral: true,
-				});
-			})
-	);
+	try {
+		const resultsData = await getJson(params);
+		const images = resultsData.images_results;
+		if (!images || images.length === 0) {
+			await interaction.editReply("No images found.");
+			return;
+		}
+		await interaction.editReply(
+			images[getRandomInt(images.length)].original
+		);
+	} catch (err) {
+		console.error(err);
+		await interaction.editReply("Uh oh something broke");
+	}
 }
 
 module.exports = {

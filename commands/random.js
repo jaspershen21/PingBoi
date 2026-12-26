@@ -1,4 +1,5 @@
 const { SlashCommandBuilder } = require("discord.js");
+const { getRandomInt, getRandomIntMin } = require("../helpers.js");
 
 const data = new SlashCommandBuilder()
 	.setName("random")
@@ -14,25 +15,22 @@ const data = new SlashCommandBuilder()
 	);
 
 async function execute(interaction) {
-	const bot = require("./../bot.js");
-
-	const maximum = interaction.options.getInteger("maximum");
+	const maximum = interaction.options.getInteger("maximum", true);
 	const minimum = interaction.options.getInteger("minimum");
 
-	if (minimum > maximum) {
+	if (minimum !== null && minimum > maximum) {
 		await interaction.reply(
 			'Lookup the definitions of "maximum" and "minimum"'
 		);
 		return;
 	}
 
-	if (minimum === null) {
-		await interaction.reply(bot.getRandomInt(maximum + 1).toString());
-	} else {
-		await interaction.reply(
-			bot.getRandomIntMin(minimum, maximum + 1).toString()
-		);
-	}
+	const value =
+		minimum === null
+			? getRandomInt(maximum + 1)
+			: getRandomIntMin(minimum, maximum + 1);
+
+	await interaction.reply(value.toString());
 }
 
 module.exports = {

@@ -1,11 +1,11 @@
-const { SlashCommandBuilder } = require("discord.js");
+const {
+	ActivityType,
+	MessageFlags,
+	SlashCommandBuilder,
+} = require("discord.js");
+const { setPresence, stopSpam } = require("../helpers.js");
 
-let spamVictim,
-	spamStarter,
-	mentionMessage,
-	spamCount,
-	spamPing,
-	currentSession;
+const SPAM_INTERVAL_MS = 3_000;
 
 const data = new SlashCommandBuilder()
 	.setName("spam")
@@ -21,103 +21,72 @@ const data = new SlashCommandBuilder()
 	);
 
 async function execute(interaction) {
-	const bot = require("./../bot.js");
+	const { client } = interaction;
 
-	if (bot.isPinging) {
+	if (client.state.spam) {
 		await interaction.reply({
 			content: "The transmutation circle is currently being used.",
-			emphemeral: true,
+			flags: MessageFlags.Ephemeral,
 		});
 		return;
 	}
 
-	spamVictim = interaction.options.getUser("target");
-	spamStarter = interaction.user.id;
-	mentionMessage =
-		"<@" +
-		spamStarter +
-		"> " +
-		(interaction.options.getString("message") !== null
-			? interaction.options.getString("message")
-			: "");
+	const victim = interaction.options.getUser("target", true);
+	const starterId = interaction.user.id;
+	const extraMessage = interaction.options.getString("message") ?? "";
+	const mentionMessage = `<@${starterId}> ${extraMessage}`.trim();
 
-	await spamVictim
-		.send(mentionMessage)
-		.then(async () => {
-			await interaction.member.guild.members
-				.fetch(spamVictim.id)
-				.then((member) => {
-					interaction.reply("Now pinging " + member.nickname);
-				});
-			bot.client.user.setActivity("bully simulator", { type: "PLAYING" });
-
-			module.exports.spamVictim = spamVictim;
-			module.exports.spamStarter = spamStarter;
-			module.exports.mentionMessage = mentionMessage;
-			bot.isPinging = true;
-
-			await setSpamPing(bot);
-		})
-		.catch((err) => {
-			console.error(err);
-
-			interaction.reply({
-				content: "I am unable to bully them",
-				emphemeral: true,
-			});
-			bot.client.user.setActivity(bot.defaultStatus, {
-				type: "WATCHING",
-			});
-			bot.isPinging = false;
+	try {
+		await victim.send(mentionMessage);
+	} catch (err) {
+		console.error(err);
+		stopSpam(client);
+		await interaction.reply({
+			content: "I am unable to bully them",
+			flags: MessageFlags.Ephemeral,
 		});
-}
-
-async function setSpamPing(bot) {
-	spamCount = 1;
-
-	module.exports.spamPing = await setInterval(() => {
-		spamVictim.send(mentionMessage).catch((err) => {
-			console.error(err);
-
-			bot.client.users.cache.get(bot.ownerID).send("error: " + err);
-			clearInterval(spamPing);
-			bot.isPinging = false;
-		});
-
-		module.exports.spamCount = ++spamCount;
-		module.exports.currentSession = calculateSpamTime();
-	}, 3000);
-}
-
-function calculateSpamTime() {
-	let time = "";
-
-	const hours = Math.floor(spamCount / 1200);
-	const minutes = Math.floor(spamCount / 20 - hours * 60);
-	const seconds = Math.floor(spamCount * 3 - minutes * 60 - hours * 3600);
-
-	if (hours != 0) {
-		time += hours.toString() + " hours, ";
-	}
-	if (minutes != 0) {
-		time += minutes.toString() + " minutes, ";
-	}
-	if (seconds != 0) {
-		time += seconds.toString() + " seconds ";
+		return;
 	}
 
-	return time;
+	const member = await interaction.guild?.members
+		.fetch(victim.id)
+		.catch(() => null);
+	const displayName = member?.displayName ?? victim.displayName;
+
+	await interaction.reply(`Now pinging ${displayName}`);
+	setPresence(client, "bully simulator", ActivityType.Playing);
+
+	const session = {
+		victim,
+		starterId,
+		mentionMessage,
+		count: 1,
+		interval: null,
+	};
+
+	session.interval = setInterval(() => {
+		victim
+			.send(mentionMessage)
+			.then(() => {
+				session.count += 1;
+			})
+			.catch((err) => {
+				console.error(err);
+				stopSpam(client);
+				const ownerId = process.env.OWNER_ID;
+				if (ownerId) {
+					client.users
+						.fetch(ownerId)
+						.then((owner) => owner.send(`error: ${err}`))
+						.catch(console.error);
+				}
+			});
+	}, SPAM_INTERVAL_MS);
+
+	client.state.spam = session;
 }
 
 module.exports = {
 	data,
 	execute,
-
-	spamVictim,
-	spamStarter,
-	mentionMessage,
-	spamCount,
-	spamPing,
-
-	currentSession,
 };

@@ -1,4 +1,5 @@
 const { SlashCommandBuilder } = require("discord.js");
+const { getRandomInt } = require("../helpers.js");
 
 const data = new SlashCommandBuilder()
 	.setName("idiot")
@@ -8,20 +9,12 @@ const data = new SlashCommandBuilder()
 	);
 
 async function execute(interaction) {
-	const bot = require("./../bot.js");
+	const targetId =
+		getRandomInt(2) === 0
+			? interaction.user.id
+			: interaction.options.getUser("user", true).id;
 
-	switch (bot.getRandomInt(2)) {
-		case 0:
-			await interaction.reply(
-				"<@" + interaction.user.id + "> is an idiot"
-			);
-			break;
-		case 1:
-			await interaction.reply(
-				"<@" + interaction.options.getUser("user") + "> is an idiot"
-			);
-			break;
-	}
+	await interaction.reply(`<@${targetId}> is an idiot`);
 }
 
 module.exports = {

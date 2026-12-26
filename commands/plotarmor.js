@@ -1,20 +1,18 @@
 const { SlashCommandBuilder } = require("discord.js");
+const { isOwner } = require("../helpers.js");
 
 const data = new SlashCommandBuilder()
 	.setName("plotarmor")
 	.setDescription("Enables the bot (Owner Only)");
 
 async function execute(interaction) {
-	const bot = require("./../bot.js");
-
-	if (!bot.isDisabled) {
-		interaction.reply("HUH?! Did you __***SAY***__ something?!");
-	} else if (interaction.user.id === bot.ownerID) {
-		bot.isDisabled = false;
-
-		interaction.reply("*Summons inpenetrable shield*");
-	} else if (interaction.user.id !== bot.ownerID) {
-		interaction.reply(
+	if (!interaction.client.state.isDisabled) {
+		await interaction.reply("HUH?! Did you __***SAY***__ something?!");
+	} else if (isOwner(interaction.user.id)) {
+		interaction.client.state.isDisabled = false;
+		await interaction.reply("*Summons inpenetrable shield*");
+	} else {
+		await interaction.reply(
 			"ERROR: User is too inexperienced to use this command."
 		);
 	}

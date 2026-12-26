@@ -1,51 +1,52 @@
-const { SlashCommandBuilder } = require("discord.js");
+const { MessageFlags, SlashCommandBuilder } = require("discord.js");
+const { calculateSpamDuration, isOwner, stopSpam } = require("../helpers.js");
 
 const data = new SlashCommandBuilder()
 	.setName("stop")
 	.setDescription("Stop bullying");
 
 async function execute(interaction) {
-	const bot = require("./../bot.js");
-	const spam = require("./spam.js");
-
+	const { client } = interaction;
+	const { spam } = client.state;
 	const messageAuthor = interaction.user.id;
 
-	if (!bot.isPinging) {
-		interaction.reply({
+	if (!spam) {
+		await interaction.reply({
 			content: 'What ever do you mean "stop"?',
-			ephemeral: true,
-		});
-		return;
-	} else if (
-		messageAuthor != spam.spamVictim.id ||
-		messageAuthor != bot.ownerID ||
-		messageAuthor != spam.spamStarter
-	) {
-		interaction.reply({
-			content: "This does not concern you, go along now",
-			ephemeral: true,
+			flags: MessageFlags.Ephemeral,
 		});
 		return;
 	}
 
-	interaction.reply("https://i.redd.it/7rtkq25zvj751.jpg");
-	interaction.member.guild.members
-		.fetch(spam.spamVictim.id)
-		.then((member) => {
-			bot.client.channels.cache
-				.get(interaction.channelId)
-				.send(
-					member.nickname +
-						" was pinged " +
-						spam.spamCount +
-						" times" +
-						"\nPinged for " +
-						spam.currentSession
-				);
+	if (
+		messageAuthor !== spam.victim.id &&
+		!isOwner(messageAuthor) &&
+		messageAuthor !== spam.starterId
+	) {
+		await interaction.reply({
+			content: "This does not concern you, go along now",
+			flags: MessageFlags.Ephemeral,
 		});
-	clearInterval(spam.spamPing);
-	bot.isPinging = false;
-	bot.client.user.setActivity(bot.defaultStatus, { type: "WATCHING" });
+		return;
+	}
+
+	const { victim, count } = spam;
+	const duration = calculateSpamDuration(count);
+	stopSpam(client);
+
+	await interaction.reply("https://i.redd.it/7rtkq25zvj751.jpg");
+
+	const member = await interaction.guild?.members
+		.fetch(victim.id)
+		.catch(() => null);
+	const displayName = member?.displayName ?? victim.displayName;
+	const channel =
+		interaction.channel ??
+		(await client.channels.fetch(interaction.channelId));
+
+	await channel.send(
+		`${displayName} was pinged ${count} times\nPinged for ${duration}`
+	);
 }
 
 module.exports = {

@@ -1,4 +1,4 @@
-const { SlashCommandBuilder } = require("discord.js");
+const { MessageFlags, SlashCommandBuilder } = require("discord.js");
 
 const data = new SlashCommandBuilder()
 	.setName("burstspam")
@@ -11,21 +11,27 @@ const data = new SlashCommandBuilder()
 	);
 
 async function execute(interaction) {
-	const targetUser = interaction.options.get("user");
-	const inputMessage = interaction.options.get("input") || "";
+	const targetUser = interaction.options.getUser("user", true);
+	const inputMessage = interaction.options.getString("input") ?? "";
 	const mentionMessage = `<@${targetUser.id}> ${inputMessage}`.trim();
 
 	try {
 		// Burst of three
-		interaction.reply(mentionMessage);
-		interaction.followUp(mentionMessage);
-		interaction.followUp(mentionMessage);
+		await interaction.reply(mentionMessage);
+		await interaction.followUp(mentionMessage);
+		await interaction.followUp(mentionMessage);
 	} catch (error) {
 		console.error("Error sending burst messages:", error);
-		await interaction.reply({
+		const errorPayload = {
 			content: "An error occurred while sending the messages.",
-			ephemeral: true,
-		});
+			flags: MessageFlags.Ephemeral,
+		};
+
+		if (interaction.replied || interaction.deferred) {
+			await interaction.followUp(errorPayload);
+		} else {
+			await interaction.reply(errorPayload);
+		}
 	}
 }
 

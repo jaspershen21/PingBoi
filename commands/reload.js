@@ -1,8 +1,9 @@
-const { SlashCommandBuilder } = require("discord.js");
+const { MessageFlags, SlashCommandBuilder } = require("discord.js");
+const { isOwner } = require("../helpers.js");
 
 const data = new SlashCommandBuilder()
 	.setName("reload")
-	.setDescription("Reloads a command.")
+	.setDescription("Reloads a command (Owner Only)")
 	.addStringOption((option) =>
 		option
 			.setName("command")
@@ -11,33 +12,43 @@ const data = new SlashCommandBuilder()
 	);
 
 async function execute(interaction) {
-	// Need to make developer only
+	if (!isOwner(interaction.user.id)) {
+		await interaction.reply({
+			content: "Do you own this bot? That's what I thought.",
+			flags: MessageFlags.Ephemeral,
+		});
+		return;
+	}
+
 	const commandName = interaction.options
 		.getString("command", true)
 		.toLowerCase();
 	const command = interaction.client.commands.get(commandName);
 
-	// Check if command to reload exists
 	if (!command) {
-		return interaction.reply(
-			`There is no command with name \`${commandName}\`!`
-		);
+		await interaction.reply({
+			content: `There is no command with name \`${commandName}\`!`,
+			flags: MessageFlags.Ephemeral,
+		});
+		return;
 	}
 
-	// Reload the command
-	delete require.cache[require.resolve(`./${command.data.name}.js`)];
+	const commandPath = require.resolve(`./${command.data.name}.js`);
+	delete require.cache[commandPath];
 
 	try {
-		const newCommand = require(`./${command.data.name}.js`);
+		const newCommand = require(commandPath);
 		interaction.client.commands.set(newCommand.data.name, newCommand);
-		await interaction.reply(
-			`Command \`${newCommand.data.name}\` was reloaded!`
-		);
+		await interaction.reply({
+			content: `Command \`${newCommand.data.name}\` was reloaded!`,
+			flags: MessageFlags.Ephemeral,
+		});
 	} catch (error) {
 		console.error(error);
-		await interaction.reply(
-			`There was an error while reloading a command \`${command.data.name}\`:\n\`${error.message}\``
-		);
+		await interaction.reply({
+			content: `There was an error while reloading command \`${command.data.name}\`:\n\`${error.message}\``,
+			flags: MessageFlags.Ephemeral,
+		});
 	}
 }
 

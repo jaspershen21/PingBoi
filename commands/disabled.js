@@ -5,10 +5,8 @@ const data = new SlashCommandBuilder()
 	.setDescription("Check disabled status of bot");
 
 async function execute(interaction) {
-	const bot = require("./../bot.js");
-
 	await interaction.reply(
-		bot.isDisabled
+		interaction.client.state.isDisabled
 			? "PingBoi is currently disabled"
 			: "PingBoi is currently enabled"
 	);
