@@ -36,9 +36,9 @@ async function execute(interaction) {
 	const responseData = await response.json();
 
 	let botResponse = "";
-	if (Object.prototype.hasOwnProperty.call(responseData, "generated_text")) {
+	if (Object.hasOwn(responseData, "generated_text")) {
 		botResponse = responseData.generated_text;
-	} else if (Object.prototype.hasOwnProperty.call(responseData, "error")) {
+	} else if (Object.hasOwn(responseData, "error")) {
 		botResponse = responseData.error;
 	}
 
@@ -46,7 +46,7 @@ async function execute(interaction) {
 		.setColor("#34003d")
 		.setAuthor({
 			// prettier-ignore
-			name: "\"" + interaction.options.getString("input") + "\"",
+			name: '"' + interaction.options.getString("input") + '"',
 			iconURL: interaction.member.displayAvatarURL(),
 		})
 		.setDescription(botResponse);

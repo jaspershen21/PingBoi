@@ -7,26 +7,22 @@
 		"test": "echo \"Error: no test specified\" && exit 1",
 		"start": "node .",
 		"deploy-commands": "node deploy-commands.js",
-		"lint": "npx eslint .",
-		"prettier-write": "npx prettier . --write",
-		"prettier-check": "npx prettier . --check"
+		"check": "biome check .",
+		"check:fix": "biome check --write .",
+		"lint": "biome lint .",
+		"format": "biome format --write ."
 	},
 	"author": "",
 	"license": "ISC",
 	"dependencies": {
-		"discord.js": "^14.15.3",
+		"discord.js": "^14.29.0",
 		"dotenv": "^16.4.5",
 		"google-search-results-nodejs": "^2.1.0"
 	},
-	"devDependencies": {
-		"@eslint/eslintrc": "^3.1.0",
-		"@eslint/js": "^9.6.0",
-		"eslint": "^9.6.0",
-		"eslint-config-prettier": "^9.1.0",
-		"globals": "^15.8.0",
-		"prettier": "3.3.2"
-	},
 	"engines": {
-		"node": "16.x"
+		"node": ">=26"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "2.6.12"
 	}
 }
