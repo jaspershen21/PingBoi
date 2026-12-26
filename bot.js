@@ -18,6 +18,7 @@ client.cooldowns = new Collection();
 client.state = {
 	isDisabled: false,
 	spam: null,
+	ddlcHistory: new Map(),
 };
 
 // Load commands
