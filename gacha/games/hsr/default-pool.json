@@ -1,0 +1,566 @@
+{
+	"updatedAt": 1735300000000,
+	"standard5Chars": [
+		{
+			"id": "1003",
+			"name": "Himeko",
+			"type": "character",
+			"rarity": 5,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1003.png"
+		},
+		{
+			"id": "1004",
+			"name": "Welt",
+			"type": "character",
+			"rarity": 5,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1004.png"
+		},
+		{
+			"id": "1101",
+			"name": "Bronya",
+			"type": "character",
+			"rarity": 5,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1101.png"
+		},
+		{
+			"id": "1104",
+			"name": "Gepard",
+			"type": "character",
+			"rarity": 5,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1104.png"
+		},
+		{
+			"id": "1107",
+			"name": "Clara",
+			"type": "character",
+			"rarity": 5,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1107.png"
+		},
+		{
+			"id": "1209",
+			"name": "Yanqing",
+			"type": "character",
+			"rarity": 5,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1209.png"
+		},
+		{
+			"id": "1211",
+			"name": "Bailu",
+			"type": "character",
+			"rarity": 5,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1211.png"
+		}
+	],
+	"standard5Weapons": [
+		{
+			"id": "23000",
+			"name": "Night on the Milky Way",
+			"type": "weapon",
+			"rarity": 5,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/light_cone/23000.png"
+		},
+		{
+			"id": "23001",
+			"name": "In the Name of the World",
+			"type": "weapon",
+			"rarity": 5,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/light_cone/23001.png"
+		},
+		{
+			"id": "23002",
+			"name": "Something Irreplaceable",
+			"type": "weapon",
+			"rarity": 5,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/light_cone/23002.png"
+		},
+		{
+			"id": "23003",
+			"name": "But the Battle Isn't Over",
+			"type": "weapon",
+			"rarity": 5,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/light_cone/23003.png"
+		},
+		{
+			"id": "23004",
+			"name": "Moment of Victory",
+			"type": "weapon",
+			"rarity": 5,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/light_cone/23004.png"
+		},
+		{
+			"id": "23005",
+			"name": "Sleep Like the Dead",
+			"type": "weapon",
+			"rarity": 5,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/light_cone/23005.png"
+		},
+		{
+			"id": "23006",
+			"name": "Time Waits for No One",
+			"type": "weapon",
+			"rarity": 5,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/light_cone/23006.png"
+		}
+	],
+	"standard4Chars": [
+		{
+			"id": "1001",
+			"name": "March 7th",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1001.png"
+		},
+		{
+			"id": "1002",
+			"name": "Dan Heng",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1002.png"
+		},
+		{
+			"id": "1008",
+			"name": "Arlan",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1008.png"
+		},
+		{
+			"id": "1009",
+			"name": "Asta",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1009.png"
+		},
+		{
+			"id": "1013",
+			"name": "Herta",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1013.png"
+		},
+		{
+			"id": "1105",
+			"name": "Natasha",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1105.png"
+		},
+		{
+			"id": "1106",
+			"name": "Pela",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1106.png"
+		},
+		{
+			"id": "1103",
+			"name": "Serval",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1103.png"
+		},
+		{
+			"id": "1108",
+			"name": "Sampo",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1108.png"
+		},
+		{
+			"id": "1109",
+			"name": "Hook",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1109.png"
+		},
+		{
+			"id": "1201",
+			"name": "Qingque",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1201.png"
+		},
+		{
+			"id": "1202",
+			"name": "Tingyun",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1202.png"
+		},
+		{
+			"id": "1206",
+			"name": "Sushang",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1206.png"
+		},
+		{
+			"id": "1207",
+			"name": "Yukong",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1207.png"
+		},
+		{
+			"id": "1110",
+			"name": "Lynx",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1110.png"
+		},
+		{
+			"id": "1111",
+			"name": "Luka",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1111.png"
+		},
+		{
+			"id": "1210",
+			"name": "Guinaifen",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1210.png"
+		},
+		{
+			"id": "1215",
+			"name": "Hanya",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1215.png"
+		},
+		{
+			"id": "1214",
+			"name": "Xueyi",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1214.png"
+		},
+		{
+			"id": "1312",
+			"name": "Misha",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1312.png"
+		},
+		{
+			"id": "1301",
+			"name": "Gallagher",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1301.png"
+		},
+		{
+			"id": "1223",
+			"name": "Moze",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1223.png"
+		}
+	],
+	"standard4Weapons": [
+		{
+			"id": "21000",
+			"name": "Post-Op Conversation",
+			"type": "weapon",
+			"rarity": 4,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/light_cone/21000.png"
+		},
+		{
+			"id": "21001",
+			"name": "Good Night and Sleep Well",
+			"type": "weapon",
+			"rarity": 4,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/light_cone/21001.png"
+		},
+		{
+			"id": "21002",
+			"name": "Day One of My New Life",
+			"type": "weapon",
+			"rarity": 4,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/light_cone/21002.png"
+		},
+		{
+			"id": "21003",
+			"name": "Only Silence Remains",
+			"type": "weapon",
+			"rarity": 4,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/light_cone/21003.png"
+		},
+		{
+			"id": "21004",
+			"name": "Memories of the Past",
+			"type": "weapon",
+			"rarity": 4,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/light_cone/21004.png"
+		},
+		{
+			"id": "21005",
+			"name": "The Moles Welcome You",
+			"type": "weapon",
+			"rarity": 4,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/light_cone/21005.png"
+		},
+		{
+			"id": "21006",
+			"name": "The Birth of the Self",
+			"type": "weapon",
+			"rarity": 4,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/light_cone/21006.png"
+		},
+		{
+			"id": "21007",
+			"name": "Shared Feeling",
+			"type": "weapon",
+			"rarity": 4,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/light_cone/21007.png"
+		},
+		{
+			"id": "21008",
+			"name": "Eyes of the Prey",
+			"type": "weapon",
+			"rarity": 4,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/light_cone/21008.png"
+		},
+		{
+			"id": "21009",
+			"name": "Landau's Choice",
+			"type": "weapon",
+			"rarity": 4,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/light_cone/21009.png"
+		},
+		{
+			"id": "21010",
+			"name": "Swordplay",
+			"type": "weapon",
+			"rarity": 4,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/light_cone/21010.png"
+		},
+		{
+			"id": "21011",
+			"name": "Planetary Rendezvous",
+			"type": "weapon",
+			"rarity": 4,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/light_cone/21011.png"
+		},
+		{
+			"id": "21012",
+			"name": "A Secret Vow",
+			"type": "weapon",
+			"rarity": 4,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/light_cone/21012.png"
+		},
+		{
+			"id": "21013",
+			"name": "Make the World Clamor",
+			"type": "weapon",
+			"rarity": 4,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/light_cone/21013.png"
+		},
+		{
+			"id": "21014",
+			"name": "Perfect Timing",
+			"type": "weapon",
+			"rarity": 4,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/light_cone/21014.png"
+		},
+		{
+			"id": "21015",
+			"name": "Resolution Shines As Pearls of Sweat",
+			"type": "weapon",
+			"rarity": 4,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/light_cone/21015.png"
+		},
+		{
+			"id": "21016",
+			"name": "Trend of the Universal Market",
+			"type": "weapon",
+			"rarity": 4,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/light_cone/21016.png"
+		},
+		{
+			"id": "21017",
+			"name": "Subscribe for More!",
+			"type": "weapon",
+			"rarity": 4,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/light_cone/21017.png"
+		},
+		{
+			"id": "21018",
+			"name": "Dance! Dance! Dance!",
+			"type": "weapon",
+			"rarity": 4,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/light_cone/21018.png"
+		},
+		{
+			"id": "21019",
+			"name": "Under the Blue Sky",
+			"type": "weapon",
+			"rarity": 4,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/light_cone/21019.png"
+		},
+		{
+			"id": "21020",
+			"name": "Geniuses' Repose",
+			"type": "weapon",
+			"rarity": 4,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/light_cone/21020.png"
+		},
+		{
+			"id": "21043",
+			"name": "Concert for Two",
+			"type": "weapon",
+			"rarity": 4,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/light_cone/21043.png"
+		}
+	],
+	"weapons3": [
+		{
+			"id": "20000",
+			"name": "Arrows",
+			"type": "weapon",
+			"rarity": 3,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/light_cone/20000.png"
+		},
+		{
+			"id": "20001",
+			"name": "Cornucopia",
+			"type": "weapon",
+			"rarity": 3,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/light_cone/20001.png"
+		},
+		{
+			"id": "20002",
+			"name": "Collapsing Sky",
+			"type": "weapon",
+			"rarity": 3,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/light_cone/20002.png"
+		},
+		{
+			"id": "20003",
+			"name": "Amber",
+			"type": "weapon",
+			"rarity": 3,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/light_cone/20003.png"
+		},
+		{
+			"id": "20004",
+			"name": "Void",
+			"type": "weapon",
+			"rarity": 3,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/light_cone/20004.png"
+		},
+		{
+			"id": "20005",
+			"name": "Chorus",
+			"type": "weapon",
+			"rarity": 3,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/light_cone/20005.png"
+		},
+		{
+			"id": "20006",
+			"name": "Data Bank",
+			"type": "weapon",
+			"rarity": 3,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/light_cone/20006.png"
+		},
+		{
+			"id": "20007",
+			"name": "Darting Arrow",
+			"type": "weapon",
+			"rarity": 3,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/light_cone/20007.png"
+		},
+		{
+			"id": "20008",
+			"name": "Fine Fruit",
+			"type": "weapon",
+			"rarity": 3,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/light_cone/20008.png"
+		},
+		{
+			"id": "20009",
+			"name": "Shattered Home",
+			"type": "weapon",
+			"rarity": 3,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/light_cone/20009.png"
+		},
+		{
+			"id": "20010",
+			"name": "Defense",
+			"type": "weapon",
+			"rarity": 3,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/light_cone/20010.png"
+		},
+		{
+			"id": "20011",
+			"name": "Loop",
+			"type": "weapon",
+			"rarity": 3,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/light_cone/20011.png"
+		},
+		{
+			"id": "20012",
+			"name": "Meshing Cogs",
+			"type": "weapon",
+			"rarity": 3,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/light_cone/20012.png"
+		},
+		{
+			"id": "20013",
+			"name": "Passkey",
+			"type": "weapon",
+			"rarity": 3,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/light_cone/20013.png"
+		},
+		{
+			"id": "20014",
+			"name": "Adversarial",
+			"type": "weapon",
+			"rarity": 3,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/light_cone/20014.png"
+		},
+		{
+			"id": "20015",
+			"name": "Multiplication",
+			"type": "weapon",
+			"rarity": 3,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/light_cone/20015.png"
+		},
+		{
+			"id": "20016",
+			"name": "Mutual Demise",
+			"type": "weapon",
+			"rarity": 3,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/light_cone/20016.png"
+		},
+		{
+			"id": "20017",
+			"name": "Pioneering",
+			"type": "weapon",
+			"rarity": 3,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/light_cone/20017.png"
+		},
+		{
+			"id": "20018",
+			"name": "Hidden Shadow",
+			"type": "weapon",
+			"rarity": 3,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/light_cone/20018.png"
+		},
+		{
+			"id": "20019",
+			"name": "Mediation",
+			"type": "weapon",
+			"rarity": 3,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/light_cone/20019.png"
+		},
+		{
+			"id": "20020",
+			"name": "Sagacity",
+			"type": "weapon",
+			"rarity": 3,
+			"iconUrl": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/light_cone/20020.png"
+		}
+	]
+}

@@ -1,0 +1,285 @@
+{
+	"updatedAt": 1735300000000,
+	"chars6": [
+		{
+			"id": "char_103_angel",
+			"name": "Exusiai",
+			"type": "character",
+			"rarity": 6,
+			"iconUrl": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/avatar/char_103_angel.png"
+		},
+		{
+			"id": "char_172_svrash",
+			"name": "SilverAsh",
+			"type": "character",
+			"rarity": 6,
+			"iconUrl": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/avatar/char_172_svrash.png"
+		},
+		{
+			"id": "char_202_demkni",
+			"name": "Saria",
+			"type": "character",
+			"rarity": 6,
+			"iconUrl": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/avatar/char_202_demkni.png"
+		},
+		{
+			"id": "char_180_amgoat",
+			"name": "Eyjafjalla",
+			"type": "character",
+			"rarity": 6,
+			"iconUrl": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/avatar/char_180_amgoat.png"
+		},
+		{
+			"id": "char_350_surtr",
+			"name": "Surtr",
+			"type": "character",
+			"rarity": 6,
+			"iconUrl": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/avatar/char_350_surtr.png"
+		},
+		{
+			"id": "char_311_mudrok",
+			"name": "Mudrock",
+			"type": "character",
+			"rarity": 6,
+			"iconUrl": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/avatar/char_311_mudrok.png"
+		},
+		{
+			"id": "char_293_thorns",
+			"name": "Thorns",
+			"type": "character",
+			"rarity": 6,
+			"iconUrl": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/avatar/char_293_thorns.png"
+		},
+		{
+			"id": "char_4064_mlynar",
+			"name": "Młynar",
+			"type": "character",
+			"rarity": 6,
+			"iconUrl": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/avatar/char_4064_mlynar.png"
+		},
+		{
+			"id": "char_4087_ines",
+			"name": "Ines",
+			"type": "character",
+			"rarity": 6,
+			"iconUrl": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/avatar/char_4087_ines.png"
+		}
+	],
+	"chars5": [
+		{
+			"id": "char_102_texas",
+			"name": "Texas",
+			"type": "character",
+			"rarity": 5,
+			"iconUrl": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/avatar/char_102_texas.png"
+		},
+		{
+			"id": "char_140_whitew",
+			"name": "Lappland",
+			"type": "character",
+			"rarity": 5,
+			"iconUrl": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/avatar/char_140_whitew.png"
+		},
+		{
+			"id": "char_128_plosis",
+			"name": "Ptilopsis",
+			"type": "character",
+			"rarity": 5,
+			"iconUrl": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/avatar/char_128_plosis.png"
+		},
+		{
+			"id": "char_143_ghost",
+			"name": "Specter",
+			"type": "character",
+			"rarity": 5,
+			"iconUrl": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/avatar/char_143_ghost.png"
+		},
+		{
+			"id": "char_108_silent",
+			"name": "Silence",
+			"type": "character",
+			"rarity": 5,
+			"iconUrl": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/avatar/char_108_silent.png"
+		},
+		{
+			"id": "char_171_bldsk",
+			"name": "Warfarin",
+			"type": "character",
+			"rarity": 5,
+			"iconUrl": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/avatar/char_171_bldsk.png"
+		},
+		{
+			"id": "char_115_headbr",
+			"name": "Zima",
+			"type": "character",
+			"rarity": 5,
+			"iconUrl": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/avatar/char_115_headbr.png"
+		},
+		{
+			"id": "char_201_moeshd",
+			"name": "Croissant",
+			"type": "character",
+			"rarity": 5,
+			"iconUrl": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/avatar/char_201_moeshd.png"
+		}
+	],
+	"chars4": [
+		{
+			"id": "char_151_myrtle",
+			"name": "Myrtle",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/avatar/char_151_myrtle.png"
+		},
+		{
+			"id": "char_185_frncat",
+			"name": "Mousse",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/avatar/char_185_frncat.png"
+		},
+		{
+			"id": "char_117_myrrh",
+			"name": "Myrrh",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/avatar/char_117_myrrh.png"
+		},
+		{
+			"id": "char_196_sunbr",
+			"name": "Gummy",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/avatar/char_196_sunbr.png"
+		},
+		{
+			"id": "char_149_scave",
+			"name": "Scavenger",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/avatar/char_149_scave.png"
+		},
+		{
+			"id": "char_126_shotst",
+			"name": "Meteor",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/avatar/char_126_shotst.png"
+		},
+		{
+			"id": "char_150_snakek",
+			"name": "Cuora",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/avatar/char_150_snakek.png"
+		},
+		{
+			"id": "char_277_sqrrel",
+			"name": "Shaw",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/avatar/char_277_sqrrel.png"
+		}
+	],
+	"chars3": [
+		{
+			"id": "char_124_kroos",
+			"name": "Kroos",
+			"type": "character",
+			"rarity": 3,
+			"iconUrl": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/avatar/char_124_kroos.png"
+		},
+		{
+			"id": "char_208_melan",
+			"name": "Melantha",
+			"type": "character",
+			"rarity": 3,
+			"iconUrl": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/avatar/char_208_melan.png"
+		},
+		{
+			"id": "char_123_fang",
+			"name": "Fang",
+			"type": "character",
+			"rarity": 3,
+			"iconUrl": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/avatar/char_123_fang.png"
+		},
+		{
+			"id": "char_209_ardign",
+			"name": "Cardigan",
+			"type": "character",
+			"rarity": 3,
+			"iconUrl": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/avatar/char_209_ardign.png"
+		},
+		{
+			"id": "char_210_stward",
+			"name": "Steward",
+			"type": "character",
+			"rarity": 3,
+			"iconUrl": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/avatar/char_210_stward.png"
+		},
+		{
+			"id": "char_211_adnach",
+			"name": "Adnachiel",
+			"type": "character",
+			"rarity": 3,
+			"iconUrl": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/avatar/char_211_adnach.png"
+		},
+		{
+			"id": "char_212_ansel",
+			"name": "Ansel",
+			"type": "character",
+			"rarity": 3,
+			"iconUrl": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/avatar/char_212_ansel.png"
+		},
+		{
+			"id": "char_240_wyvern",
+			"name": "Vanilla",
+			"type": "character",
+			"rarity": 3,
+			"iconUrl": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/avatar/char_240_wyvern.png"
+		},
+		{
+			"id": "char_278_orchid",
+			"name": "Orchid",
+			"type": "character",
+			"rarity": 3,
+			"iconUrl": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/avatar/char_278_orchid.png"
+		},
+		{
+			"id": "char_281_popka",
+			"name": "Popukar",
+			"type": "character",
+			"rarity": 3,
+			"iconUrl": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/avatar/char_281_popka.png"
+		},
+		{
+			"id": "char_282_catap",
+			"name": "Catapult",
+			"type": "character",
+			"rarity": 3,
+			"iconUrl": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/avatar/char_282_catap.png"
+		},
+		{
+			"id": "char_283_midn",
+			"name": "Midnight",
+			"type": "character",
+			"rarity": 3,
+			"iconUrl": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/avatar/char_283_midn.png"
+		},
+		{
+			"id": "char_284_spot",
+			"name": "Spot",
+			"type": "character",
+			"rarity": 3,
+			"iconUrl": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/avatar/char_284_spot.png"
+		},
+		{
+			"id": "char_279_excu",
+			"name": "Beagle",
+			"type": "character",
+			"rarity": 3,
+			"iconUrl": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/main/avatar/char_279_excu.png"
+		}
+	],
+	"allByName": {}
+}

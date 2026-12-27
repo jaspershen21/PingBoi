@@ -2,7 +2,7 @@
 
 const { ActivityType, PresenceUpdateStatus } = require("discord.js");
 
-const DEFAULT_STATUS = "the gacha system not giving me a S-Rank";
+const DEFAULT_STATUS = "you";
 
 // Minimum inclusive, maximum exclusive
 function getRandomIntMin(min, max) {

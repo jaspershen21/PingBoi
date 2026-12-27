@@ -1,0 +1,636 @@
+{
+	"updatedAt": 1735300000000,
+	"standard5Chars": [
+		{
+			"id": "diluc",
+			"name": "Diluc",
+			"type": "character",
+			"rarity": 5,
+			"iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Diluc.png"
+		},
+		{
+			"id": "jean",
+			"name": "Jean",
+			"type": "character",
+			"rarity": 5,
+			"iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Qin.png"
+		},
+		{
+			"id": "mona",
+			"name": "Mona",
+			"type": "character",
+			"rarity": 5,
+			"iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Mona.png"
+		},
+		{
+			"id": "qiqi",
+			"name": "Qiqi",
+			"type": "character",
+			"rarity": 5,
+			"iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Qiqi.png"
+		},
+		{
+			"id": "keqing",
+			"name": "Keqing",
+			"type": "character",
+			"rarity": 5,
+			"iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Keqing.png"
+		},
+		{
+			"id": "tighnari",
+			"name": "Tighnari",
+			"type": "character",
+			"rarity": 5,
+			"iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Tighnari.png"
+		},
+		{
+			"id": "dehya",
+			"name": "Dehya",
+			"type": "character",
+			"rarity": 5,
+			"iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Dehya.png"
+		},
+		{
+			"id": "yumemizuki_mizuki",
+			"name": "Yumemizuki Mizuki",
+			"type": "character",
+			"rarity": 5,
+			"iconUrl": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Mizuki.png"
+		}
+	],
+	"standard5Weapons": [
+		{
+			"id": "skyward_blade",
+			"name": "Skyward Blade",
+			"type": "weapon",
+			"rarity": 5,
+			"iconUrl": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Sword_Dvalin.png"
+		},
+		{
+			"id": "aquila_favonia",
+			"name": "Aquila Favonia",
+			"type": "weapon",
+			"rarity": 5,
+			"iconUrl": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Sword_Falcon.png"
+		},
+		{
+			"id": "skyward_pride",
+			"name": "Skyward Pride",
+			"type": "weapon",
+			"rarity": 5,
+			"iconUrl": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Claymore_Dvalin.png"
+		},
+		{
+			"id": "wolfs_gravestone",
+			"name": "Wolf's Gravestone",
+			"type": "weapon",
+			"rarity": 5,
+			"iconUrl": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Claymore_Wolfmound.png"
+		},
+		{
+			"id": "skyward_spine",
+			"name": "Skyward Spine",
+			"type": "weapon",
+			"rarity": 5,
+			"iconUrl": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Pole_Dvalin.png"
+		},
+		{
+			"id": "primordial_jade_winged_spear",
+			"name": "Primordial Jade Winged-Spear",
+			"type": "weapon",
+			"rarity": 5,
+			"iconUrl": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Pole_Morax.png"
+		},
+		{
+			"id": "skyward_atlas",
+			"name": "Skyward Atlas",
+			"type": "weapon",
+			"rarity": 5,
+			"iconUrl": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Catalyst_Dvalin.png"
+		},
+		{
+			"id": "lost_prayer_to_the_sacred_winds",
+			"name": "Lost Prayer to the Sacred Winds",
+			"type": "weapon",
+			"rarity": 5,
+			"iconUrl": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Catalyst_Fourwinds.png"
+		},
+		{
+			"id": "skyward_harp",
+			"name": "Skyward Harp",
+			"type": "weapon",
+			"rarity": 5,
+			"iconUrl": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Bow_Dvalin.png"
+		},
+		{
+			"id": "amos_bow",
+			"name": "Amos' Bow",
+			"type": "weapon",
+			"rarity": 5,
+			"iconUrl": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Bow_Amos.png"
+		}
+	],
+	"standard4Chars": [
+		{
+			"id": "barbara",
+			"name": "Barbara",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": null
+		},
+		{
+			"id": "beidou",
+			"name": "Beidou",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": null
+		},
+		{
+			"id": "bennett",
+			"name": "Bennett",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": null
+		},
+		{
+			"id": "chongyun",
+			"name": "Chongyun",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": null
+		},
+		{
+			"id": "fischl",
+			"name": "Fischl",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": null
+		},
+		{
+			"id": "ningguang",
+			"name": "Ningguang",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": null
+		},
+		{
+			"id": "noelle",
+			"name": "Noelle",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": null
+		},
+		{
+			"id": "razor",
+			"name": "Razor",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": null
+		},
+		{
+			"id": "sucrose",
+			"name": "Sucrose",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": null
+		},
+		{
+			"id": "xiangling",
+			"name": "Xiangling",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": null
+		},
+		{
+			"id": "xingqiu",
+			"name": "Xingqiu",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": null
+		},
+		{
+			"id": "diona",
+			"name": "Diona",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": null
+		},
+		{
+			"id": "xinyan",
+			"name": "Xinyan",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": null
+		},
+		{
+			"id": "rosaria",
+			"name": "Rosaria",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": null
+		},
+		{
+			"id": "yanfei",
+			"name": "Yanfei",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": null
+		},
+		{
+			"id": "sayu",
+			"name": "Sayu",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": null
+		},
+		{
+			"id": "kujou_sara",
+			"name": "Kujou Sara",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": null
+		},
+		{
+			"id": "thoma",
+			"name": "Thoma",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": null
+		},
+		{
+			"id": "gorou",
+			"name": "Gorou",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": null
+		},
+		{
+			"id": "yun_jin",
+			"name": "Yun Jin",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": null
+		},
+		{
+			"id": "kuki_shinobu",
+			"name": "Kuki Shinobu",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": null
+		},
+		{
+			"id": "shikanoin_heizou",
+			"name": "Shikanoin Heizou",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": null
+		},
+		{
+			"id": "collei",
+			"name": "Collei",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": null
+		},
+		{
+			"id": "dori",
+			"name": "Dori",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": null
+		},
+		{
+			"id": "candace",
+			"name": "Candace",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": null
+		},
+		{
+			"id": "layla",
+			"name": "Layla",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": null
+		},
+		{
+			"id": "faruzan",
+			"name": "Faruzan",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": null
+		},
+		{
+			"id": "yaoyao",
+			"name": "Yaoyao",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": null
+		},
+		{
+			"id": "mika",
+			"name": "Mika",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": null
+		},
+		{
+			"id": "kaveh",
+			"name": "Kaveh",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": null
+		},
+		{
+			"id": "kirara",
+			"name": "Kirara",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": null
+		},
+		{
+			"id": "lynette",
+			"name": "Lynette",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": null
+		},
+		{
+			"id": "freminet",
+			"name": "Freminet",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": null
+		},
+		{
+			"id": "charlotte",
+			"name": "Charlotte",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": null
+		},
+		{
+			"id": "chevreuse",
+			"name": "Chevreuse",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": null
+		},
+		{
+			"id": "gaming",
+			"name": "Gaming",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": null
+		},
+		{
+			"id": "sethos",
+			"name": "Sethos",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": null
+		},
+		{
+			"id": "kachina",
+			"name": "Kachina",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": null
+		},
+		{
+			"id": "ororon",
+			"name": "Ororon",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": null
+		},
+		{
+			"id": "lan_yan",
+			"name": "Lan Yan",
+			"type": "character",
+			"rarity": 4,
+			"iconUrl": null
+		}
+	],
+	"standard4Weapons": [
+		{
+			"id": "favonius_sword",
+			"name": "Favonius Sword",
+			"type": "weapon",
+			"rarity": 4,
+			"iconUrl": null
+		},
+		{
+			"id": "the_flute",
+			"name": "The Flute",
+			"type": "weapon",
+			"rarity": 4,
+			"iconUrl": null
+		},
+		{
+			"id": "sacrificial_sword",
+			"name": "Sacrificial Sword",
+			"type": "weapon",
+			"rarity": 4,
+			"iconUrl": null
+		},
+		{
+			"id": "lions_roar",
+			"name": "Lion's Roar",
+			"type": "weapon",
+			"rarity": 4,
+			"iconUrl": null
+		},
+		{
+			"id": "favonius_greatsword",
+			"name": "Favonius Greatsword",
+			"type": "weapon",
+			"rarity": 4,
+			"iconUrl": null
+		},
+		{
+			"id": "the_bell",
+			"name": "The Bell",
+			"type": "weapon",
+			"rarity": 4,
+			"iconUrl": null
+		},
+		{
+			"id": "sacrificial_greatsword",
+			"name": "Sacrificial Greatsword",
+			"type": "weapon",
+			"rarity": 4,
+			"iconUrl": null
+		},
+		{
+			"id": "rainslasher",
+			"name": "Rainslasher",
+			"type": "weapon",
+			"rarity": 4,
+			"iconUrl": null
+		},
+		{
+			"id": "dragons_bane",
+			"name": "Dragon's Bane",
+			"type": "weapon",
+			"rarity": 4,
+			"iconUrl": null
+		},
+		{
+			"id": "favonius_lance",
+			"name": "Favonius Lance",
+			"type": "weapon",
+			"rarity": 4,
+			"iconUrl": null
+		},
+		{
+			"id": "favonius_codex",
+			"name": "Favonius Codex",
+			"type": "weapon",
+			"rarity": 4,
+			"iconUrl": null
+		},
+		{
+			"id": "the_widsith",
+			"name": "The Widsith",
+			"type": "weapon",
+			"rarity": 4,
+			"iconUrl": null
+		},
+		{
+			"id": "sacrificial_fragments",
+			"name": "Sacrificial Fragments",
+			"type": "weapon",
+			"rarity": 4,
+			"iconUrl": null
+		},
+		{
+			"id": "eye_of_perception",
+			"name": "Eye of Perception",
+			"type": "weapon",
+			"rarity": 4,
+			"iconUrl": null
+		},
+		{
+			"id": "favonius_warbow",
+			"name": "Favonius Warbow",
+			"type": "weapon",
+			"rarity": 4,
+			"iconUrl": null
+		},
+		{
+			"id": "the_stringless",
+			"name": "The Stringless",
+			"type": "weapon",
+			"rarity": 4,
+			"iconUrl": null
+		},
+		{
+			"id": "sacrificial_bow",
+			"name": "Sacrificial Bow",
+			"type": "weapon",
+			"rarity": 4,
+			"iconUrl": null
+		},
+		{
+			"id": "rust",
+			"name": "Rust",
+			"type": "weapon",
+			"rarity": 4,
+			"iconUrl": null
+		}
+	],
+	"weapons3": [
+		{
+			"id": "cool_steel",
+			"name": "Cool Steel",
+			"type": "weapon",
+			"rarity": 3,
+			"iconUrl": null
+		},
+		{
+			"id": "harbinger_of_dawn",
+			"name": "Harbinger of Dawn",
+			"type": "weapon",
+			"rarity": 3,
+			"iconUrl": null
+		},
+		{
+			"id": "skyrider_sword",
+			"name": "Skyrider Sword",
+			"type": "weapon",
+			"rarity": 3,
+			"iconUrl": null
+		},
+		{
+			"id": "debate_club",
+			"name": "Debate Club",
+			"type": "weapon",
+			"rarity": 3,
+			"iconUrl": null
+		},
+		{
+			"id": "ferrous_shadow",
+			"name": "Ferrous Shadow",
+			"type": "weapon",
+			"rarity": 3,
+			"iconUrl": null
+		},
+		{
+			"id": "bloodtainted_greatsword",
+			"name": "Bloodtainted Greatsword",
+			"type": "weapon",
+			"rarity": 3,
+			"iconUrl": null
+		},
+		{
+			"id": "black_tassel",
+			"name": "Black Tassel",
+			"type": "weapon",
+			"rarity": 3,
+			"iconUrl": null
+		},
+		{
+			"id": "magic_guide",
+			"name": "Magic Guide",
+			"type": "weapon",
+			"rarity": 3,
+			"iconUrl": null
+		},
+		{
+			"id": "thrilling_tales_of_dragon_slayers",
+			"name": "Thrilling Tales of Dragon Slayers",
+			"type": "weapon",
+			"rarity": 3,
+			"iconUrl": null
+		},
+		{
+			"id": "emerald_orb",
+			"name": "Emerald Orb",
+			"type": "weapon",
+			"rarity": 3,
+			"iconUrl": null
+		},
+		{
+			"id": "raven_bow",
+			"name": "Raven Bow",
+			"type": "weapon",
+			"rarity": 3,
+			"iconUrl": null
+		},
+		{
+			"id": "sharpshooters_oath",
+			"name": "Sharpshooter's Oath",
+			"type": "weapon",
+			"rarity": 3,
+			"iconUrl": null
+		},
+		{
+			"id": "slingshot",
+			"name": "Slingshot",
+			"type": "weapon",
+			"rarity": 3,
+			"iconUrl": null
+		}
+	]
+}

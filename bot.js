@@ -2,6 +2,7 @@ const fs = require("node:fs");
 const path = require("node:path");
 const { Client, Collection, GatewayIntentBits } = require("discord.js");
 const { stopSpam } = require("./helpers.js");
+const { closeDb } = require("./gacha/db.js");
 
 require("dotenv").config();
 
@@ -59,6 +60,7 @@ for (const file of eventFiles) {
 
 function shutdown() {
 	stopSpam(client);
+	closeDb();
 	client.destroy();
 	process.exit(0);
 }

@@ -70,7 +70,19 @@ async function execute(interaction) {
 				name: "/burstspam <user> [input]",
 				value: "Abuse mental state in a burst",
 			},
-			{ name: "/ddlc <input>", value: "Talk to the DDLC Yuri chatbot" }
+			{ name: "/ddlc <input>", value: "Talk to the DDLC Yuri chatbot" },
+			{
+				name: "/gacha pull [game]",
+				value: "Pull on active banners (Genshin, HSR, ZZZ, Arknights)",
+			},
+			{
+				name: "/gacha stats [game] [user]",
+				value: "View global pity and pull statistics",
+			},
+			{
+				name: "/gacha leaderboard [game] [metric] [banner]",
+				value: "Compare gacha stats across this server",
+			}
 		)
 		.setTimestamp()
 		.setFooter({

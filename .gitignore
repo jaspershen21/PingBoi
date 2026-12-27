@@ -1,2 +1,5 @@
 .env
 node_modules
+data/gacha.db*
+data/cache/
+docs/
